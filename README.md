@@ -1,5 +1,4 @@
 [README.md](https://github.com/user-attachments/files/36416191/README.md)
-# RFM-segmentation# RFM Customer Segmentation in Python
 
 Individual assignment for MSIN0312 Programming for Analytics (MSc Marketing Science, UCL).
 
